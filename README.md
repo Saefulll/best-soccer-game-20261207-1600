@@ -1,7 +1,12 @@
 # Kampung Kickoff — a 5v5 street soccer game
 
-An original 2D top-down soccer game for the make.fun best-soccer-game
-competition. Two teams of five play two 60-second halves on a walled street
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Saefulll/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Saefulll/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+An original 2D top-down soccer game for the
+[Make the best soccer game bounty](https://make.fun/bounty/best-soccer-game-20261207-1600)
+on make.fun. Two teams of five play two 60-second halves on a walled street
 pitch: pass, dribble, shoot, tackle, and beat the keeper.
 
 - **Kampung Kites** (red, you) vs **Harbor Herons** (blue, AI).
